@@ -1,0 +1,9 @@
+Package: com.nightwind.homebarsiri
+Name: HomeBarSiri
+Version: 0.0.1
+Architecture: iphoneos-arm
+Description: Adds a double-tap to the homebar to invoke Type to Siri
+Maintainer: Nightwind
+Author: Nightwind
+Section: Tweaks
+Depends: firmware (>=12.2) | ${LIBSWIFT}, firmware (>= 11.0), mobilesubstrate (>= 0.9.5000)
